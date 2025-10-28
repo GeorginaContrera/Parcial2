@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #cceeff; 
+  color: black; 
+}
+
+/* Título principal */
+h1 {
+  color: black;
+}
+
+/* Footer */
+footer {
+  color: #0077b6; 
+}
+
+form input {
+  margin: 5px;
+  padding: 5px;
+}
